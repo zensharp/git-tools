@@ -89,4 +89,6 @@ $ git feature prune
 
 
 ## Git Sweep (Experimental)
-*Synchronizes the local repository with the remote*
+*Deletes the local feature branches that are merged into the main branch of the remote*
+
+This tool does not fetch or pull, so update the main branch first.
